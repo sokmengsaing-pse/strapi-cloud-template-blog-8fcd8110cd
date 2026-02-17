@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "companies",
+  "info": {
+    "singularName": "company",
+    "pluralName": "companies",
+    "displayName": "company"
+  },
+  "options": {
+    "comment": ""
+  },
+  "attributes": {
+    "company": {
+      "type": "string"
+    }
+  }
+}
